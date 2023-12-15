@@ -7,7 +7,7 @@
 3. Осведомленный гражданин - армянская общественная организация 
 4. [Urbanista](https://urbanista.am/)
 5. [Хайк Залибекян](https://t.me/HaykZal)
-6. [Yerevan community](https://t.me/yerevancommunity)  Канала про Ереван: важные новости, события, проблемы, афиша, и многое другое.
+6. [Yerevan community](https://t.me/yerevancommunity)  Канал про Ереван: важные новости, события, проблемы, афиша, и многое другое.
 
 
 ## Ресурсы
