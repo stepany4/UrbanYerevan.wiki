@@ -9,6 +9,9 @@
 5. [Хайк Залибекян](https://t.me/HaykZal)
 6. [Yerevan community](https://t.me/yerevancommunity)  Канал про Ереван: важные новости, события, проблемы, афиша, и многое другое.
 
+## Армянские блогеры, которым могут быть интересны урбан-темы:
+1. [Carfreeyerevan](https://www.instagram.com/carfreeyerevan/)
+2. [Streetsofyerevan](https://www.instagram.com/streetofyerevan/)
 
 ## Ресурсы
 Карта Еревана 1983 года https://retromap.ru/1519834_40.201641,44.528317 http://www.etomesto.ru/karta6987/ 
