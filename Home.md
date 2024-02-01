@@ -23,7 +23,7 @@
 
 
 ## Ресурсы
-0. Платформа для подачи обращений городским властям Active Citizen https://activecitizen.yerevan.am/ [Android](https://play.google.com/store/apps/details?id=com.ActiveCitizen.TheOnlyGroup) [IPhone](https://apps.apple.com/us/app/active-citizen-app/id6473451509)
+1. Платформа для подачи обращений городским властям Active Citizen https://activecitizen.yerevan.am/ [Android](https://play.google.com/store/apps/details?id=com.ActiveCitizen.TheOnlyGroup) [IPhone](https://apps.apple.com/us/app/active-citizen-app/id6473451509)
 1. Карта Еревана 1983 года https://retromap.ru/1519834_40.201641,44.528317 http://www.etomesto.ru/karta6987/ 
 2. Приложение road control armenia [android](https://play.google.com/store/apps/details?id=com.road.control.am&hl=en_US) [iphone](https://apps.apple.com/am/app/road-control-armenia/id1574700607)
 3. Карта городских проблем [cityproblems.am](cityproblems.am)
