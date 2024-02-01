@@ -11,7 +11,7 @@
 
 ## Армянские блогеры, которым могут быть интересны урбан-темы:
 1. [Carfreeyerevan](https://www.instagram.com/carfreeyerevan/)
-2. [Streetsofyerevan](https://www.instagram.com/streetofyerevan/)
+2. [Streetsofyerevan](https://www.instagram.com/streetsofyerevan/)
 
 ## Ресурсы
 Карта Еревана 1983 года https://retromap.ru/1519834_40.201641,44.528317 http://www.etomesto.ru/karta6987/ 
